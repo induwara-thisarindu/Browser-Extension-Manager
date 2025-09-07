@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans", sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 93%);
+}
+
+button {
+    cursor: pointer;
+}
+
+main {
+    max-width: 1300px;
+    margin-inline: auto;
+}
+
+/* Nav */
+
+header {
+    padding: 10px;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 15px;
+    align-items: center;
+    border-radius: 20px;
+}
+
+header nav .logo img {
+    width: auto;
+}
+
+header nav .logo svg {
+  color: #ff5a36; /* default color */
+}
+
+header nav .theme_toggle .light_mode_toggle {
+    width: auto;
+    background-color: hsl(0, 0%, 93%);
+    padding: 10px;
+    border-radius: 20%;
+    cursor: pointer;
+}
+
+/* End of Nav */
+
+/* Main Section */
+
+section {
+    margin-top: 25px;
+}
+
+section header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+section header .header_title h1 {
+    font-weight: bold;
+}
+
+section header .header_filter_btns {
+    display: flex;
+    gap: 10px;
+}
+
+section header .header_filter_btns button {
+    background-color: white;
+    padding: 10px;
+    padding-inline: 15px;
+    border-radius: 20px;
+    border: 1px solid hsl(217, 61%, 90%);
+    font-size: 15px;
+}
+
+section header .header_filter_btns .active_btn {
+    background-color: hsl(3, 77%, 44%);
+    color: white;
+    border: none;
+}
+
+.extention_cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+    padding: 10px;
+    margin-bottom: 30px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-items: center;
+}
+
+.extention_card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 375px;
+}
+
+.extention_card .extention_card_info {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.extention_card .extention_card_info h2 {
+    margin-bottom: 10px;
+}
+
+.extention_card .extention_card_info p {
+    color: hsl(226, 11%, 37%);
+}
+
+.extention_card .extention_card_info img {
+    width: 70px;
+    height: 70px;
+}
+
+.extention_card .extention_card_actions {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.extention_card .extention_card_actions .remove_btn {
+    background-color: white;
+    border: 1px solid hsl(0, 0%, 78%);
+    padding: 5px;
+    padding-inline: 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.extention_card .extention_card_actions .active_statBtn {
+    background-color: hsl(0, 0%, 93%);
+    border: none;
+    padding: 5px;
+    padding-inline: 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+body.dark-mode {
+    background-image: linear-gradient(180deg, #040918 0%, #091540 50%);
+    color: #f1f1f1;
+}
+
+body.dark-mode header nav {
+    background-color: hsl(226, 25%, 17%);
+}
+
+body.dark-mode header nav .logo svg {
+  color: #fff; /* white in dark mode */
+}
+
+body.dark-mode section header .header_filter_btns button {
+    background-color: #242526;
+    color: #f1f1f1;
+    border: 1px solid #444;
+}
+
+body.dark-mode section header .header_filter_btns .active_btn {
+    background-color: #ff5a36;
+    color: #fff;
+    border: none;
+}
+
+body.dark-mode .extention_card {
+    background-color:hsl(226, 25%, 17%);
+    color: #f1f1f1;
+}
+
+body.dark-mode .extention_card .extention_card_info p {
+    color: #b0b3b8;
+}
+
+body.dark-mode .extention_card .extention_card_actions .remove_btn {
+    background-color: #242526;
+    color: #f1f1f1;
+    border: 1px solid #444;
+}
+
+body.dark-mode .extention_card .extention_card_actions .active_statBtn {
+    background-color: #18191a;
+    color: #f1f1f1;
+}
+
+.icon-sun { display: none; }
+.icon-moon { display: inline; }
+
+body.dark-mode .icon-sun { display: inline; }
+body.dark-mode .icon-moon { display: none; }
+
+body.dark-mode header nav .theme_toggle .light_mode_toggle  {
+  background: hsl(225, 23%, 24%);
+  border: none;
+  border-radius: 10px;
+}

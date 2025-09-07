@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <nav>
+        <div class="logo">
+          <svg">
+            <img src="./assets/images/logo.svg" fill="currentColor" alt="logo">
+          </svg>
+        </div>
+       <div class="theme_toggle">
+          <button class="light_mode_toggle" aria-label="Toggle dark mode">
+            <span class="icon-moon">
+              <img src="assets/images/icon-moon.svg" alt="moon" >
+            </span>
+            <span class="icon-sun">
+              <img src="assets/images/icon-sun.svg" alt="sun">
+            </span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <section>
+      <header>
+        <div class="header_title">
+          <h1>Extensions List</h1>
+        </div>
+        <div class="header_filter_btns">
+          <button id="all_btn" class="active_btn">All</button>
+          <button id="active_btn">Active</button>
+          <button id="inactive_btn">Inactive</button>
+        </div>
+      </header>
+      <div class="extention_cards" id="extention_cards">
+      </div>
+    </section>
+  </main>
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+  <script src="script.js"></script>
+</body>
+</html>
